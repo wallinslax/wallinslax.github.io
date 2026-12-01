@@ -12,7 +12,7 @@ npm run build    # output in dist/
 
 ## Write an article
 
-Add a Markdown file to `src/content/articles/` with front matter (`title`, `description`, `pubDate`, optional `tags`, `draft`). Push to `master` and the `Deploy to GitHub Pages` workflow publishes it.
+Add a Markdown file to `src/content/articles/` with front matter (`title`, `description`, `pubDate`, optional `tags`, `visibility`). Merge to `mainline` and the `Deploy to GitHub Pages` workflow publishes it.
 
 ## Languages
 
